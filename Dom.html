@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Example</title>
+</head>
+<body>
+    <h1 id="heading">Welcome</h1>
+    <p class="info">Learn JavaScript</p>
+    <p class="info">Practice JvaScript</p>
+
+    <script>
+        // select an element using its ID
+        const title=document.getElementById("heading");
+
+        //select the first element using its class
+        const firstInfo=document.querySelector(".info");
+
+        //select all elements using their class
+        const allInfo=document.querySelectorAll(".info");
+
+        //Display the selected content
+        console.log(title.textContent);
+        console.log(firstInfo.textContent);
+        console.log(allInfo.length);
+    </script>
+
+</body>
+</html>
